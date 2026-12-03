@@ -17,6 +17,6 @@ EXPOSE 5050
 CMD ["python3", "/home/myapp/sample_app.py"]
 EOF
 cd tempdir
-docker build -t sampleapp .
+docker build --no-cache -t sampleapp .
 docker run -d -p 5050:5050 --name samplerunning sampleapp
 docker ps -a
